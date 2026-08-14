@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Callum — AI Automation Systems</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0B1220;
+    --panel:#111A2E;
+    --text:#F0EFEA;
+    --text-dim:#8B93A7;
+    --amber:#FFB000;
+    --blue:#4C6FFF;
+    --line:#243352;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    background:var(--ink);
+    color:var(--text);
+    font-family:'Inter',sans-serif;
+    line-height:1.6;
+  }
+  .mono{font-family:'IBM Plex Mono',monospace;}
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px;}
+
+  header{
+    padding:24px 0;
+    border-bottom:1px solid var(--line);
+  }
+  header .wrap{display:flex;justify-content:space-between;align-items:center;}
+  .brand{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;}
+  .status{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12px;
+    color:var(--amber);
+    display:flex;align-items:center;gap:8px;
+  }
+  .status::before{
+    content:'';
+    width:7px;height:7px;border-radius:50%;
+    background:var(--amber);
+    box-shadow:0 0 8px var(--amber);
+  }
+
+  .hero{padding:80px 0 64px;}
+  .hero .eyebrow{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:13px;color:var(--blue);
+    letter-spacing:0.05em;margin-bottom:16px;
+  }
+  .hero h1{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:44px;font-weight:700;
+    line-height:1.15;
+    max-width:600px;
+    margin-bottom:20px;
+  }
+  .hero p.sub{
+    font-size:17px;color:var(--text-dim);
+    max-width:520px;margin-bottom:32px;
+  }
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap;}
+  .btn{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:13px;
+    padding:12px 22px;
+    border-radius:6px;
+    text-decoration:none;
+    display:inline-block;
+    transition:transform .15s, opacity .15s;
+  }
+  .btn:hover{transform:translateY(-2px);}
+  .btn-primary{background:var(--amber);color:var(--ink);font-weight:600;}
+  .btn-secondary{border:1px solid var(--line);color:var(--text);}
+
+  section{padding:56px 0;border-top:1px solid var(--line);}
+  .section-label{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12px;color:var(--text-dim);
+    text-transform:uppercase;letter-spacing:0.08em;
+    margin-bottom:24px;
+  }
+
+  .log-entry{
+    display:grid;grid-template-columns:100px 1fr;
+    gap:20px;padding:20px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .log-entry:last-child{border-bottom:none;}
+  .log-date{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12px;color:var(--amber);
+  }
+  .log-body h3{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:18px;margin-bottom:8px;
+  }
+  .log-body p{color:var(--text-dim);font-size:14.5px;margin-bottom:10px;}
+  .tag-row{display:flex;gap:8px;flex-wrap:wrap;}
+  .tag{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:11px;color:var(--blue);
+    border:1px solid var(--line);
+    padding:3px 8px;border-radius:4px;
+  }
+
+  .cap-grid{
+    display:grid;grid-template-columns:1fr 1fr;
+    gap:14px;
+  }
+  @media(max-width:560px){.cap-grid{grid-template-columns:1fr;}}
+  .cap{
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:18px;
+    background:var(--panel);
+  }
+  .cap .cap-label{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:11px;color:var(--amber);
+    margin-bottom:6px;
+  }
+  .cap p{font-size:14px;color:var(--text-dim);}
+
+  footer{padding:48px 0 64px;text-align:left;}
+  footer h2{
+    font-family:'Space Grotesk',sans-serif;
+    font-size:26px;margin-bottom:14px;
+  }
+  footer p{color:var(--text-dim);margin-bottom:24px;max-width:480px;}
+  .contact-row{display:flex;gap:20px;flex-wrap:wrap;font-family:'IBM Plex Mono',monospace;font-size:14px;}
+  .contact-row a{color:var(--blue);text-decoration:none;}
+  .contact-row a:hover{text-decoration:underline;}
+
+  ::selection{background:var(--amber);color:var(--ink);}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">Callum <span style="color:var(--text-dim);font-weight:400;">// Systems</span></div>
+    <div class="status">available for work</div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="eyebrow mono">AI AUTOMATION &amp; WORKFLOW SYSTEMS</div>
+    <h1>I build the automation your business doesn't have time to.</h1>
+    <p class="sub">Operations background. Hands-on with LLM integration, no-code automation, and the unglamorous plumbing that makes AI tools actually reliable in production.</p>
+    <div class="cta-row">
+      <a href="mailto:callum@tradesflowai.co.uk" class="btn btn-primary">Get in touch</a>
+      <a href="#build-log" class="btn btn-secondary">See what I've built</a>
+    </div>
+  </div>
+</div>
+
+<section id="build-log">
+  <div class="wrap">
+    <div class="section-label">Build log</div>
+
+    <div class="log-entry">
+      <div class="log-date mono">2026</div>
+      <div class="log-body">
+        <h3>AI receptionist &amp; CRM automation — TradesFlow AI</h3>
+        <p>Designed and built an end-to-end automation system for a UK small-business product: an AI chat agent that captures leads from a live website, extracts structured customer data, and routes it automatically into a monthly-organised CRM — with GDPR-conscious data handling and liability-aware conversation design built in from the start.</p>
+        <div class="tag-row">
+          <span class="tag">Claude API</span>
+          <span class="tag">Cloudflare Workers</span>
+          <span class="tag">Google Apps Script</span>
+          <span class="tag">Google Sheets/Drive API</span>
+          <span class="tag">Prompt engineering</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="log-entry">
+      <div class="log-date mono">2026</div>
+      <div class="log-body">
+        <h3>WhatsApp + Make.com workflow design</h3>
+        <p>Architected a WhatsApp Business automation flow for receipt filing and invoice-chasing — scheduled scenario logic that checks payment status before contacting a customer, so no one gets chased for a bill they've already paid.</p>
+        <div class="tag-row">
+          <span class="tag">Make.com</span>
+          <span class="tag">WhatsApp Business API</span>
+          <span class="tag">Workflow automation</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="log-entry">
+      <div class="log-date mono">2018–2022</div>
+      <div class="log-body">
+        <h3>Operations coordination — logistics &amp; healthcare</h3>
+        <p>Four years coordinating operations for Amazon logistics, followed by four years as an operations coordinator in teleradiology — the same instinct for finding the broken step in a process and fixing it, now applied to AI systems instead of physical ones.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-label">Capabilities</div>
+    <div class="cap-grid">
+      <div class="cap">
+        <div class="cap-label mono">01 — LLM INTEGRATION</div>
+        <p>Prompt design, system-prompt engineering, and API integration with Claude and similar models for real business workflows.</p>
+      </div>
+      <div class="cap">
+        <div class="cap-label mono">02 — NO-CODE AUTOMATION</div>
+        <p>Make.com, Google Apps Script, and webhook-based automation connecting chat, CRM, and file storage systems together.</p>
+      </div>
+      <div class="cap">
+        <div class="cap-label mono">03 — OPERATIONS THINKING</div>
+        <p>Years of finding and fixing the process gap — now applied to designing automation that actually holds up in daily use.</p>
+      </div>
+      <div class="cap">
+        <div class="cap-label mono">04 — DATA-AWARE BUILDS</div>
+        <p>GDPR-conscious data handling, sensible access boundaries, and liability-aware system design from day one, not bolted on after.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <h2>Let's fix something that's broken.</h2>
+    <p>Available for freelance and contract work — AI workflow builds, automation audits, and hands-on implementation for small businesses that need this done properly.</p>
+    <div class="contact-row">
+      <a href="mailto:callum@tradesflowai.co.uk">callum@tradesflowai.co.uk</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Upwork</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
